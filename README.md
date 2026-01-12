@@ -1,5 +1,44 @@
-##Dataset Choice and Explanation
-The dataset selected for this project is the **Amazon** Sales Dataset, which contains detailed transactional records representing product sales across multiple categories and regions. It includes variables such as the order ID, date of transaction, order status (Delivered, Canceled, Returned, etc.), fulfilment method (Fulfilled by Amazon or by Merchant), product category, order amount, quantity of items purchased, and delivery location (city, state, and country). Additional fields, such as whether the transaction is business-to-business (B2B) and the transaction currency, provide further context for analysis. Overall, this dataset reflects a realistic snapshot of Amazon’s sales operations, enabling a comprehensive exploration of customer behavior, sales performance, and logistics efficiency.
-The dataset was obtained from Kaggle, a reputable open platform for sharing data and analytics resources. The original dataset, titled Amazon Sales Dataset, is publicly available at the following link: https://www.kaggle.com/datasets/karkavelrajaj/amazon-sales-dataset. Although the dataset is anonymized, it accurately mirrors the type of transactional and operational data handled by Amazon on a daily basis, making it suitable for internal analytical and machine learning experimentation.
-This dataset was selected for several reasons. First, it is directly relevant to Amazon’s core business, offering insight into sales trends, customer demand, and fulfilment efficiency. Second, it provides a rich variety of data types, including temporal, numerical, categorical, and geographical variables,  allowing for multiple analytical perspectives. Third, its structure makes it ideal for applying both descriptive analytics and predictive modeling, such as forecasting sales, segmenting customers, or predicting order returns. Finally, it offers strong potential to generate actionable insights that can contribute to Amazon’s strategic decision-making.
-Several aspects of this dataset are particularly interesting for analysis. These include identifying sales trends and seasonal patterns to support demand forecasting, segmenting customers and regions based on purchasing behavior, predicting cancellations and returns using classification models, assessing the performance of different fulfillment methods, and evaluating the profitability of various product categories. Together, these analyses will help Amazon’s Data Science and Analytics Department uncover valuable insights and strengthen data-driven decision-making across business units.
+## Dataset Choice and Explanation
+
+### Overview
+
+This project uses the **Amazon Sales Dataset**, a comprehensive transactional dataset that represents product sales across multiple categories and regions. It provides a realistic snapshot of Amazon’s operational data, enabling in-depth analysis of customer behavior, sales performance, and fulfillment efficiency.
+
+The dataset includes:
+
+- Order identifiers and transaction dates  
+- Order status (Delivered, Cancelled, Returned, etc.)  
+- Fulfillment method (Fulfilled by Amazon or Merchant)  
+- Product category  
+- Order amount and quantity  
+- Delivery location (city, state, country)  
+- Business-to-business (B2B) indicators  
+- Transaction currency  
+
+These variables allow for both descriptive analytics and predictive modeling across multiple business dimensions.
+
+---
+
+### Data Source
+
+The dataset was obtained from **Kaggle**, a reputable open platform for data and analytics resources.
+
+**Source:** Amazon Sales Dataset  
+**Link:** https://www.kaggle.com/datasets/karkavelrajaj/amazon-sales-dataset  
+
+Although anonymized, the dataset closely mirrors real-world Amazon transactional and operational data, making it highly suitable for analytical experimentation and machine learning research.
+
+
+---
+
+### Key Analytical Opportunities
+
+The dataset enables exploration of:
+
+- Sales trends and seasonal patterns for demand forecasting  
+- Customer and regional segmentation based on purchasing behavior  
+- Prediction of order cancellations and returns using classification models  
+- Performance comparison of fulfillment methods  
+- Profitability analysis across product categories  
+
+These analyses support data-driven decision making and provide valuable insight into Amazon’s sales and logistics operations.
