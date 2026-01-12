@@ -7,7 +7,7 @@ This project uses the **Amazon Sales Dataset**, a comprehensive transactional da
 The dataset includes:
 
 - Order identifiers and transaction dates  
-- Order status (Delivered, Cancelled, Returned, etc.)  
+- Order status (Delivered, Cancelled, Returned)  
 - Fulfillment method (Fulfilled by Amazon or Merchant)  
 - Product category  
 - Order amount and quantity  
@@ -16,6 +16,15 @@ The dataset includes:
 - Transaction currency  
 
 These variables allow for both descriptive analytics and predictive modeling across multiple business dimensions.
+
+---
+
+Models used:
+
+- Logistic Regression – for baseline sentiment classification of product reviews
+- Random Forest Classifier – for improved sentiment prediction using enhanced feature sets
+- TF-IDF Vectorization – for transforming review text into numerical features
+- Standard preprocessing pipelines for numerical and categorical marketing features
 
 ---
 
